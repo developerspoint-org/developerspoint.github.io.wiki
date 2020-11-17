@@ -1,4 +1,4 @@
-# Welcome to the developerspoint.github.io wiki!
+# Welcome!
 
 ## Ongoing blog series:
 ###### Blog -   Author -   Mentor (12 Weeks Program: Nov 2020 - Jan 2020)
